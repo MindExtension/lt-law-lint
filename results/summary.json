@@ -1,0 +1,23 @@
+{
+  "act": "Lietuvos Respublikos darbo kodeksas, XII-2603, suvestinė redakcija nuo 2027-01-01",
+  "faults": 9,
+  "doubtful": 6,
+  "rejected": 8,
+  "by_family_kind": {
+    "logic/contradiction": 1,
+    "logic/numeric-inconsistency": 1,
+    "reference/wrong-reference": 1,
+    "wording/drafting-error": 4,
+    "wording/unbalanced-parens": 2
+  },
+  "by_basis": {
+    "reading": 7,
+    "mechanical": 2
+  },
+  "coverage": {
+    "nuostatos": 1263,
+    "straipsniai": 258,
+    "nuorodos_patikrintos": 93,
+    "nuorodos_i_kitus_aktus": 10
+  }
+}

@@ -1,0 +1,12 @@
+Duomenų licencija / Data licence
+
+Katalogai `data/` ir `results/`: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/deed.lt
+
+Teisės aktų tekstai (`data/source/`) paimti iš Teisės aktų registro (e-TAR) atvirų duomenų:
+Lietuvos Respublikos Seimo kanceliarija, Lietuvos atvirų duomenų portalas,
+rinkinys "Teisės aktų registro duomenys", https://data.gov.lt/datasets/2613/, licencija CC BY 4.0.
+Teisės aktų tekstai yra viešas dokumentas; šaltinį nurodyti reikia.
+
+Our own findings and tables (`results/`) are CC BY 4.0. Source texts come from the Seimas Chancellery's
+Register of Legal Acts open data (CC BY 4.0); please credit both.

@@ -1,0 +1,66 @@
+{
+  "nuostatų_registre": 1263,
+  "skaitomų": 1017,
+  "neskaitomų": 246,
+  "klaidų_skaitymas_atliktas": 1017,
+  "vertinimo_skaitymas_atliktas": 1017,
+  "klaidų_aprėptis_proc": 100.0,
+  "vertinimo_aprėptis_proc": 100.0,
+  "pagal_dalis": {
+    "01": {
+      "viso": 111,
+      "klaidos": 111,
+      "vertinimas": 111
+    },
+    "02": {
+      "viso": 54,
+      "klaidos": 54,
+      "vertinimas": 54
+    },
+    "03": {
+      "viso": 59,
+      "klaidos": 59,
+      "vertinimas": 59
+    },
+    "04": {
+      "viso": 63,
+      "klaidos": 63,
+      "vertinimas": 63
+    },
+    "05": {
+      "viso": 108,
+      "klaidos": 108,
+      "vertinimas": 108
+    },
+    "06": {
+      "viso": 109,
+      "klaidos": 109,
+      "vertinimas": 109
+    },
+    "07": {
+      "viso": 98,
+      "klaidos": 98,
+      "vertinimas": 98
+    },
+    "08": {
+      "viso": 97,
+      "klaidos": 97,
+      "vertinimas": 97
+    },
+    "09": {
+      "viso": 102,
+      "klaidos": 102,
+      "vertinimas": 102
+    },
+    "10": {
+      "viso": 105,
+      "klaidos": 105,
+      "vertinimas": 105
+    },
+    "11": {
+      "viso": 111,
+      "klaidos": 111,
+      "vertinimas": 111
+    }
+  }
+}

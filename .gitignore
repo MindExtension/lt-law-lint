@@ -1,0 +1,8 @@
+data/dump/
+*.zst
+__pycache__/
+.DS_Store
+private/
+drafts/
+data/reading/assess/
+data/reading/raw/assess-*.jsonl

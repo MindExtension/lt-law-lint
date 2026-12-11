@@ -1,0 +1,2375 @@
+{
+ "slices": {
+  "01": {
+   "file": "data/slices/01.md",
+   "articles": [
+    "1",
+    "29"
+   ],
+   "ids": [
+    "dk/1/1",
+    "dk/1/2",
+    "dk/1/3",
+    "dk/1/4",
+    "dk/2/1",
+    "dk/2/2",
+    "dk/3/1",
+    "dk/3/2",
+    "dk/3/2^1",
+    "dk/3/3",
+    "dk/3/4",
+    "dk/3/5",
+    "dk/3/6",
+    "dk/3/7",
+    "dk/3/8",
+    "dk/3/9",
+    "dk/4/1",
+    "dk/4/2",
+    "dk/4/3",
+    "dk/5/1",
+    "dk/5/2",
+    "dk/5/3",
+    "dk/6/1",
+    "dk/6/2",
+    "dk/7/1",
+    "dk/7/2",
+    "dk/8/1",
+    "dk/8/2",
+    "dk/9/1",
+    "dk/9/2",
+    "dk/9/3",
+    "dk/10/1",
+    "dk/10/2",
+    "dk/11/1",
+    "dk/11/2",
+    "dk/11/3",
+    "dk/12/1",
+    "dk/12/2",
+    "dk/12/3",
+    "dk/12/4",
+    "dk/12/5",
+    "dk/13/1",
+    "dk/13/2",
+    "dk/13/3",
+    "dk/13/4",
+    "dk/14/1",
+    "dk/14/2",
+    "dk/14/3",
+    "dk/14/4",
+    "dk/14/5",
+    "dk/14/6",
+    "dk/15/1",
+    "dk/15/2",
+    "dk/15/3",
+    "dk/15/4",
+    "dk/16/1",
+    "dk/16/2",
+    "dk/16/3",
+    "dk/17",
+    "dk/18",
+    "dk/19/1",
+    "dk/19/2",
+    "dk/20",
+    "dk/21/1",
+    "dk/21/2",
+    "dk/21/3",
+    "dk/21/4",
+    "dk/21/5",
+    "dk/22/1",
+    "dk/22/2",
+    "dk/22/3",
+    "dk/22/4",
+    "dk/23/1",
+    "dk/23/2",
+    "dk/23/3",
+    "dk/23/4",
+    "dk/23/5",
+    "dk/23/6",
+    "dk/23/7",
+    "dk/23/8",
+    "dk/23/9",
+    "dk/23/10",
+    "dk/23/11",
+    "dk/23/12",
+    "dk/24/1",
+    "dk/24/2",
+    "dk/24/3",
+    "dk/24/4",
+    "dk/24/5",
+    "dk/24/6",
+    "dk/25/1",
+    "dk/25/2",
+    "dk/25/3",
+    "dk/25/4",
+    "dk/25/5",
+    "dk/25/6",
+    "dk/25/7",
+    "dk/26/1",
+    "dk/26/2",
+    "dk/26/3",
+    "dk/26/4",
+    "dk/26/5",
+    "dk/26/6",
+    "dk/27/1",
+    "dk/27/2",
+    "dk/27/3",
+    "dk/28/1",
+    "dk/28/2",
+    "dk/28/3",
+    "dk/29/1",
+    "dk/29/2"
+   ],
+   "chars": 43127
+  },
+  "02": {
+   "file": "data/slices/02.md",
+   "articles": [
+    "30",
+    "40"
+   ],
+   "ids": [
+    "dk/30/1",
+    "dk/30/2",
+    "dk/30/3",
+    "dk/30/4",
+    "dk/30/5",
+    "dk/30/6",
+    "dk/31/1",
+    "dk/31/2",
+    "dk/31/3",
+    "dk/31/4",
+    "dk/32/1",
+    "dk/32/2",
+    "dk/32/3",
+    "dk/33/1",
+    "dk/33/2",
+    "dk/33/3",
+    "dk/33/4",
+    "dk/33/5",
+    "dk/33/6",
+    "dk/34/1",
+    "dk/34/2",
+    "dk/34/3",
+    "dk/34/4",
+    "dk/35/1",
+    "dk/35/2",
+    "dk/35/3",
+    "dk/35/4",
+    "dk/35/5",
+    "dk/35/6",
+    "dk/35/7",
+    "dk/36/1",
+    "dk/36/2",
+    "dk/36/3",
+    "dk/36/4",
+    "dk/37/1",
+    "dk/37/2",
+    "dk/37/3",
+    "dk/37/4",
+    "dk/38/1",
+    "dk/38/2",
+    "dk/38/3",
+    "dk/38/4",
+    "dk/38/5",
+    "dk/39/1",
+    "dk/39/2",
+    "dk/39/3",
+    "dk/40/1",
+    "dk/40/2",
+    "dk/40/3",
+    "dk/40/4",
+    "dk/40/5",
+    "dk/40/6",
+    "dk/40/7",
+    "dk/40/8"
+   ],
+   "chars": 24527
+  },
+  "03": {
+   "file": "data/slices/03.md",
+   "articles": [
+    "41",
+    "52"
+   ],
+   "ids": [
+    "dk/41/1",
+    "dk/41/2",
+    "dk/41/3",
+    "dk/41/4",
+    "dk/42/1",
+    "dk/42/2",
+    "dk/42/3",
+    "dk/42/4",
+    "dk/43/1",
+    "dk/43/2",
+    "dk/43/3",
+    "dk/44/1",
+    "dk/44/2",
+    "dk/44/3",
+    "dk/44/4",
+    "dk/44/5",
+    "dk/44/6",
+    "dk/45/1",
+    "dk/45/2",
+    "dk/45/3",
+    "dk/45/4",
+    "dk/46/1",
+    "dk/46/2",
+    "dk/46/3",
+    "dk/46/4",
+    "dk/47/1",
+    "dk/47/2",
+    "dk/47/3",
+    "dk/48/1",
+    "dk/48/2",
+    "dk/48/3",
+    "dk/48/4",
+    "dk/49/1",
+    "dk/49/2",
+    "dk/49/3",
+    "dk/49/3^1",
+    "dk/49/4",
+    "dk/49/5",
+    "dk/49/6",
+    "dk/49/7",
+    "dk/50/1",
+    "dk/50/2",
+    "dk/50/3",
+    "dk/50/4",
+    "dk/51",
+    "dk/51/1",
+    "dk/51/2",
+    "dk/51/3",
+    "dk/51/4",
+    "dk/51/5",
+    "dk/51/6",
+    "dk/52/1",
+    "dk/52/2",
+    "dk/52/3",
+    "dk/52/4",
+    "dk/52/5",
+    "dk/52/6",
+    "dk/52/7",
+    "dk/52/8"
+   ],
+   "chars": 28557
+  },
+  "04": {
+   "file": "data/slices/04.md",
+   "articles": [
+    "53",
+    "65"
+   ],
+   "ids": [
+    "dk/53",
+    "dk/54/1",
+    "dk/54/2",
+    "dk/54/3",
+    "dk/54/4",
+    "dk/55/1",
+    "dk/55/2",
+    "dk/55/3",
+    "dk/56/1",
+    "dk/56/2",
+    "dk/56/3",
+    "dk/57/1",
+    "dk/57/2",
+    "dk/57/3",
+    "dk/57/4",
+    "dk/57/5",
+    "dk/57/6",
+    "dk/57/7",
+    "dk/57/8",
+    "dk/57/9",
+    "dk/58/1",
+    "dk/58/2",
+    "dk/58/3",
+    "dk/58/4",
+    "dk/58/5",
+    "dk/58/6",
+    "dk/59/1",
+    "dk/59/2",
+    "dk/60/1",
+    "dk/60/2",
+    "dk/60/3",
+    "dk/61/1",
+    "dk/61/2",
+    "dk/61/3",
+    "dk/61/4",
+    "dk/61/5",
+    "dk/62/1",
+    "dk/62/2",
+    "dk/62/3",
+    "dk/62/4",
+    "dk/62/5",
+    "dk/63/1",
+    "dk/63/2",
+    "dk/63/3",
+    "dk/63/4",
+    "dk/63/5",
+    "dk/63/6",
+    "dk/64/1",
+    "dk/64/2",
+    "dk/64/3",
+    "dk/64/4",
+    "dk/64/5",
+    "dk/64/6",
+    "dk/64/7",
+    "dk/65/1",
+    "dk/65/2",
+    "dk/65/3",
+    "dk/65/4",
+    "dk/65/5",
+    "dk/65/6",
+    "dk/65/7",
+    "dk/65/8",
+    "dk/65/9"
+   ],
+   "chars": 29984
+  },
+  "05": {
+   "file": "data/slices/05.md",
+   "articles": [
+    "66",
+    "100"
+   ],
+   "ids": [
+    "dk/66/1",
+    "dk/66/2",
+    "dk/67/1",
+    "dk/67/2",
+    "dk/67/3",
+    "dk/67/4",
+    "dk/68/1",
+    "dk/68/2",
+    "dk/68/3",
+    "dk/68/4",
+    "dk/68/5",
+    "dk/69/1",
+    "dk/69/2",
+    "dk/69/3",
+    "dk/69/4",
+    "dk/69/5",
+    "dk/70/1",
+    "dk/70/2",
+    "dk/70/3",
+    "dk/71/1",
+    "dk/71/2",
+    "dk/71/3",
+    "dk/72/1",
+    "dk/72/2",
+    "dk/72/3",
+    "dk/72/4",
+    "dk/72/5",
+    "dk/72/6",
+    "dk/72^1/1",
+    "dk/72^1/2",
+    "dk/72^1/3",
+    "dk/72^1/4",
+    "dk/72^1/5",
+    "dk/73",
+    "dk/74/1",
+    "dk/74/2",
+    "dk/74/3",
+    "dk/75/1",
+    "dk/75/2",
+    "dk/75/3",
+    "dk/76",
+    "dk/77",
+    "dk/78/1",
+    "dk/78/2",
+    "dk/78/3",
+    "dk/79/1",
+    "dk/79/2",
+    "dk/79/3",
+    "dk/79/4",
+    "dk/79/5",
+    "dk/79/6",
+    "dk/80/1",
+    "dk/80/2",
+    "dk/80/3",
+    "dk/81/1",
+    "dk/81/2",
+    "dk/82/1",
+    "dk/82/2",
+    "dk/82/3",
+    "dk/83/1",
+    "dk/83/2",
+    "dk/83/3",
+    "dk/83/4",
+    "dk/83/5",
+    "dk/83/6",
+    "dk/84/1",
+    "dk/84/2",
+    "dk/84/3",
+    "dk/84/4",
+    "dk/84/5",
+    "dk/84/6",
+    "dk/84/7",
+    "dk/89/1",
+    "dk/89/2",
+    "dk/89/3",
+    "dk/90/1",
+    "dk/90/2",
+    "dk/90/3",
+    "dk/91/1",
+    "dk/91/2",
+    "dk/91/3",
+    "dk/92/1",
+    "dk/92/2",
+    "dk/93/1",
+    "dk/93/2",
+    "dk/93/3",
+    "dk/94/1",
+    "dk/94/2",
+    "dk/94/3",
+    "dk/94/4",
+    "dk/94/5",
+    "dk/95/1",
+    "dk/95/2",
+    "dk/96/1",
+    "dk/96/2",
+    "dk/96/3",
+    "dk/97/1",
+    "dk/97/2",
+    "dk/98/1",
+    "dk/98/2",
+    "dk/98/3",
+    "dk/98/4",
+    "dk/98/5",
+    "dk/99/1",
+    "dk/99/2",
+    "dk/99/3",
+    "dk/100/1",
+    "dk/100/2"
+   ],
+   "chars": 43868
+  },
+  "06": {
+   "file": "data/slices/06.md",
+   "articles": [
+    "101",
+    "127"
+   ],
+   "ids": [
+    "dk/101/1",
+    "dk/101/2",
+    "dk/101/3",
+    "dk/101/4",
+    "dk/102",
+    "dk/103/1",
+    "dk/103/2",
+    "dk/103/3",
+    "dk/104/1",
+    "dk/104/2",
+    "dk/104/3",
+    "dk/105/1",
+    "dk/105/2",
+    "dk/106",
+    "dk/107/1",
+    "dk/107/2",
+    "dk/107/3",
+    "dk/107/4",
+    "dk/107/5",
+    "dk/107/6",
+    "dk/107/7",
+    "dk/108/1",
+    "dk/108/2",
+    "dk/108/3",
+    "dk/108/4",
+    "dk/108/5",
+    "dk/108/6",
+    "dk/108/7",
+    "dk/108/8",
+    "dk/108/9",
+    "dk/108/10",
+    "dk/108/11",
+    "dk/108/12",
+    "dk/108/13",
+    "dk/108/14",
+    "dk/108/15",
+    "dk/109/1",
+    "dk/109/2",
+    "dk/109/3",
+    "dk/109/4",
+    "dk/110",
+    "dk/111/1",
+    "dk/111/2",
+    "dk/112/1",
+    "dk/112/2",
+    "dk/112/3",
+    "dk/112/4",
+    "dk/112/5",
+    "dk/112/6",
+    "dk/113/1",
+    "dk/113/2",
+    "dk/113/3",
+    "dk/113/4",
+    "dk/113/5",
+    "dk/114",
+    "dk/115/1",
+    "dk/115/2",
+    "dk/115/3",
+    "dk/115/4",
+    "dk/115/5",
+    "dk/115/6",
+    "dk/115/7",
+    "dk/116/1",
+    "dk/116/2",
+    "dk/116/3",
+    "dk/117/1",
+    "dk/117/2",
+    "dk/117/3",
+    "dk/117/4",
+    "dk/117/5",
+    "dk/118/1",
+    "dk/118/2",
+    "dk/118/3",
+    "dk/118/4",
+    "dk/118/5",
+    "dk/119/1",
+    "dk/119/2",
+    "dk/119/3",
+    "dk/119/4",
+    "dk/119/5",
+    "dk/120/1",
+    "dk/120/2",
+    "dk/120/3",
+    "dk/120/4",
+    "dk/120/5",
+    "dk/121",
+    "dk/122/1",
+    "dk/122/2",
+    "dk/122/3",
+    "dk/122/4",
+    "dk/123/1",
+    "dk/123/2",
+    "dk/124/1",
+    "dk/124/2",
+    "dk/125/1",
+    "dk/125/2",
+    "dk/125/3",
+    "dk/126/1",
+    "dk/126/2",
+    "dk/126/3",
+    "dk/126/4",
+    "dk/126/5",
+    "dk/127",
+    "dk/127/1",
+    "dk/127/2",
+    "dk/127/3",
+    "dk/127/4",
+    "dk/127/5",
+    "dk/127/6"
+   ],
+   "chars": 46207
+  },
+  "07": {
+   "file": "data/slices/07.md",
+   "articles": [
+    "128",
+    "150"
+   ],
+   "ids": [
+    "dk/128/1",
+    "dk/128/2",
+    "dk/128/3",
+    "dk/128/4",
+    "dk/128/5",
+    "dk/128/6",
+    "dk/129/1",
+    "dk/129/2",
+    "dk/130/1",
+    "dk/130/2",
+    "dk/130/3",
+    "dk/130/4",
+    "dk/131/1",
+    "dk/131/2",
+    "dk/132/1",
+    "dk/132/2",
+    "dk/132/3",
+    "dk/133/1",
+    "dk/133/2",
+    "dk/133/3",
+    "dk/134/1",
+    "dk/134/2",
+    "dk/134/3",
+    "dk/134/4",
+    "dk/134/5",
+    "dk/135/1",
+    "dk/135/2",
+    "dk/135/3",
+    "dk/135/4",
+    "dk/136/1",
+    "dk/136/2",
+    "dk/137/1",
+    "dk/137/2",
+    "dk/137/3",
+    "dk/137/4",
+    "dk/138/1",
+    "dk/138/2",
+    "dk/138/3",
+    "dk/138/4",
+    "dk/138/5",
+    "dk/139/1",
+    "dk/139/2",
+    "dk/139/3",
+    "dk/139/4",
+    "dk/139/5",
+    "dk/139/6",
+    "dk/140/1",
+    "dk/140/2",
+    "dk/140/3",
+    "dk/140/4",
+    "dk/140/5",
+    "dk/140/6",
+    "dk/141/1",
+    "dk/141/2",
+    "dk/141/3",
+    "dk/141/4",
+    "dk/142/1",
+    "dk/142/2",
+    "dk/142/3",
+    "dk/143/1",
+    "dk/143/2",
+    "dk/143/3",
+    "dk/143/4",
+    "dk/144",
+    "dk/144/1",
+    "dk/144/2",
+    "dk/144/3",
+    "dk/144/4",
+    "dk/144/5",
+    "dk/144/6",
+    "dk/144/7",
+    "dk/144/8",
+    "dk/145/1",
+    "dk/145/2",
+    "dk/146/1",
+    "dk/146/2",
+    "dk/147/1",
+    "dk/147/2",
+    "dk/147/3",
+    "dk/148/1",
+    "dk/148/2",
+    "dk/148/3",
+    "dk/148/4",
+    "dk/148/5",
+    "dk/148/6",
+    "dk/148/7",
+    "dk/148/8",
+    "dk/148/9",
+    "dk/149/1",
+    "dk/149/2",
+    "dk/149/3",
+    "dk/149/4",
+    "dk/150/1",
+    "dk/150/2",
+    "dk/150/3",
+    "dk/150/4",
+    "dk/150/5",
+    "dk/150/6"
+   ],
+   "chars": 42397
+  },
+  "08": {
+   "file": "data/slices/08.md",
+   "articles": [
+    "151",
+    "180"
+   ],
+   "ids": [
+    "dk/151",
+    "dk/152/1",
+    "dk/152/2",
+    "dk/152/3",
+    "dk/153/1",
+    "dk/153/2",
+    "dk/154",
+    "dk/155/1",
+    "dk/155/2",
+    "dk/156/1",
+    "dk/156/2",
+    "dk/156/3",
+    "dk/157/1",
+    "dk/157/2",
+    "dk/157/3",
+    "dk/158/1",
+    "dk/158/2",
+    "dk/158/3",
+    "dk/158/4",
+    "dk/159/1",
+    "dk/159/2",
+    "dk/160",
+    "dk/161/1",
+    "dk/161/2",
+    "dk/162/1",
+    "dk/162/2",
+    "dk/162/3",
+    "dk/163",
+    "dk/164",
+    "dk/165/1",
+    "dk/165/2",
+    "dk/165/3",
+    "dk/165/4",
+    "dk/165/5",
+    "dk/166/1",
+    "dk/166/2",
+    "dk/166/3",
+    "dk/166/4",
+    "dk/167/1",
+    "dk/167/2",
+    "dk/167/3",
+    "dk/168/1",
+    "dk/168/2",
+    "dk/168/3",
+    "dk/168/4",
+    "dk/168/5",
+    "dk/168/6",
+    "dk/168/7",
+    "dk/169/1",
+    "dk/169/2",
+    "dk/169/3",
+    "dk/169/4",
+    "dk/170/1",
+    "dk/170/2",
+    "dk/170/3",
+    "dk/171/1",
+    "dk/171/2",
+    "dk/171/3",
+    "dk/171/4",
+    "dk/171/5",
+    "dk/171/6",
+    "dk/171/7",
+    "dk/171/8",
+    "dk/171/9",
+    "dk/171/10",
+    "dk/171/11",
+    "dk/171/12",
+    "dk/171/13",
+    "dk/171/14",
+    "dk/171/15",
+    "dk/171/16",
+    "dk/172/1",
+    "dk/172/2",
+    "dk/173/1",
+    "dk/173/2",
+    "dk/173/3",
+    "dk/173/4",
+    "dk/173/5",
+    "dk/173/6",
+    "dk/174/1",
+    "dk/174/2",
+    "dk/175/1",
+    "dk/175/2",
+    "dk/175/3",
+    "dk/175/4",
+    "dk/176/1",
+    "dk/176/2",
+    "dk/176/3",
+    "dk/177/1",
+    "dk/177/2",
+    "dk/178",
+    "dk/179/1",
+    "dk/179/2",
+    "dk/179/3",
+    "dk/179/4",
+    "dk/180/1",
+    "dk/180/2"
+   ],
+   "chars": 45629
+  },
+  "09": {
+   "file": "data/slices/09.md",
+   "articles": [
+    "181",
+    "206"
+   ],
+   "ids": [
+    "dk/181/1",
+    "dk/181/2",
+    "dk/181/3",
+    "dk/181/4",
+    "dk/181/5",
+    "dk/182/1",
+    "dk/182/2",
+    "dk/182/3",
+    "dk/182/4",
+    "dk/182/5",
+    "dk/183/1",
+    "dk/183/2",
+    "dk/184/1",
+    "dk/184/2",
+    "dk/184/3",
+    "dk/185/1",
+    "dk/185/2",
+    "dk/185/3",
+    "dk/185/4",
+    "dk/185/5",
+    "dk/185/6",
+    "dk/185/7",
+    "dk/185/8",
+    "dk/185/9",
+    "dk/185/10",
+    "dk/185/11",
+    "dk/185/12",
+    "dk/186/1",
+    "dk/186/2",
+    "dk/186/3",
+    "dk/187",
+    "dk/188/1",
+    "dk/188/2",
+    "dk/188/3",
+    "dk/188/4",
+    "dk/188/5",
+    "dk/188/6",
+    "dk/188/7",
+    "dk/188/8",
+    "dk/188/9",
+    "dk/189/1",
+    "dk/189/2",
+    "dk/189/3",
+    "dk/190",
+    "dk/191",
+    "dk/192/1",
+    "dk/192/2",
+    "dk/192/3",
+    "dk/192/4",
+    "dk/192/5",
+    "dk/192/6",
+    "dk/193/1",
+    "dk/193/2",
+    "dk/193/3",
+    "dk/193/4",
+    "dk/193/5",
+    "dk/194/1",
+    "dk/194/2",
+    "dk/194/3",
+    "dk/195/1",
+    "dk/195/2",
+    "dk/195/3",
+    "dk/195/4",
+    "dk/195/5",
+    "dk/196/1",
+    "dk/196/2",
+    "dk/197/1",
+    "dk/197/2",
+    "dk/197/3",
+    "dk/197/4",
+    "dk/197/5",
+    "dk/198/1",
+    "dk/198/2",
+    "dk/198/3",
+    "dk/198/4",
+    "dk/198/5",
+    "dk/198/6",
+    "dk/199",
+    "dk/200/1",
+    "dk/200/2",
+    "dk/201/1",
+    "dk/201/2",
+    "dk/202",
+    "dk/203/1",
+    "dk/203/2",
+    "dk/203/3",
+    "dk/204/1",
+    "dk/204/2",
+    "dk/204/3",
+    "dk/204/4",
+    "dk/204/5",
+    "dk/204/6",
+    "dk/205/1",
+    "dk/205/2",
+    "dk/205/3",
+    "dk/205/4",
+    "dk/205/5",
+    "dk/206/1",
+    "dk/206/2",
+    "dk/206/3",
+    "dk/206/4",
+    "dk/206/5"
+   ],
+   "chars": 46444
+  },
+  "10": {
+   "file": "data/slices/10.md",
+   "articles": [
+    "207",
+    "233"
+   ],
+   "ids": [
+    "dk/207/1",
+    "dk/207/2",
+    "dk/207/3",
+    "dk/207/4",
+    "dk/207/5",
+    "dk/208/1",
+    "dk/208/2",
+    "dk/208/3",
+    "dk/208/4",
+    "dk/208/5",
+    "dk/209/1",
+    "dk/209/2",
+    "dk/209/3",
+    "dk/210/1",
+    "dk/210/2",
+    "dk/210/3",
+    "dk/211/1",
+    "dk/211/2",
+    "dk/211/3",
+    "dk/211/4",
+    "dk/211/5",
+    "dk/212/1",
+    "dk/212/2",
+    "dk/213/1",
+    "dk/213/2",
+    "dk/213/3",
+    "dk/213/4",
+    "dk/213/5",
+    "dk/213/6",
+    "dk/214/1",
+    "dk/214/2",
+    "dk/214/3",
+    "dk/215/1",
+    "dk/215/2",
+    "dk/215/3",
+    "dk/216/1",
+    "dk/216/2",
+    "dk/217/1",
+    "dk/217/2",
+    "dk/217/3",
+    "dk/217/4",
+    "dk/218/1",
+    "dk/218/2",
+    "dk/218/3",
+    "dk/218/4",
+    "dk/218/5",
+    "dk/218/6",
+    "dk/219/1",
+    "dk/219/2",
+    "dk/220/1",
+    "dk/220/2",
+    "dk/220/3",
+    "dk/221/1",
+    "dk/221/2",
+    "dk/221/3",
+    "dk/221/4",
+    "dk/221/5",
+    "dk/221/6",
+    "dk/222/1",
+    "dk/222/2",
+    "dk/222/3",
+    "dk/223/1",
+    "dk/223/2",
+    "dk/223/3",
+    "dk/223/4",
+    "dk/223/5",
+    "dk/224/1",
+    "dk/224/2",
+    "dk/224/3",
+    "dk/225/1",
+    "dk/225/2",
+    "dk/226/1",
+    "dk/226/2",
+    "dk/226/3",
+    "dk/226/4",
+    "dk/226/5",
+    "dk/226/6",
+    "dk/226/7",
+    "dk/226/8",
+    "dk/226/9",
+    "dk/226/10",
+    "dk/226/11",
+    "dk/226/12",
+    "dk/227",
+    "dk/228/1",
+    "dk/228/2",
+    "dk/228/3",
+    "dk/228/4",
+    "dk/228/5",
+    "dk/229/1",
+    "dk/229/2",
+    "dk/230/1",
+    "dk/230/2",
+    "dk/230/3",
+    "dk/231/1",
+    "dk/231/2",
+    "dk/231/3",
+    "dk/231/4",
+    "dk/231/5",
+    "dk/231/6",
+    "dk/231/7",
+    "dk/232/1",
+    "dk/232/2",
+    "dk/232/3",
+    "dk/233"
+   ],
+   "chars": 41928
+  },
+  "11": {
+   "file": "data/slices/11.md",
+   "articles": [
+    "234",
+    "260"
+   ],
+   "ids": [
+    "dk/234/1",
+    "dk/234/2",
+    "dk/234/3",
+    "dk/235/1",
+    "dk/235/2",
+    "dk/235/3",
+    "dk/235/4",
+    "dk/235/5",
+    "dk/236/1",
+    "dk/236/2",
+    "dk/236/3",
+    "dk/236/4",
+    "dk/236/5",
+    "dk/236/6",
+    "dk/236/7",
+    "dk/237/1",
+    "dk/237/2",
+    "dk/237/3",
+    "dk/237/4",
+    "dk/237/5",
+    "dk/237/6",
+    "dk/238/1",
+    "dk/238/2",
+    "dk/238/3",
+    "dk/239/1",
+    "dk/239/2",
+    "dk/240/1",
+    "dk/240/2",
+    "dk/240/3",
+    "dk/240/4",
+    "dk/240/5",
+    "dk/240/6",
+    "dk/240/7",
+    "dk/240/8",
+    "dk/241/1",
+    "dk/241/2",
+    "dk/241/3",
+    "dk/241/4",
+    "dk/241/5",
+    "dk/241/6",
+    "dk/241/7",
+    "dk/242/1",
+    "dk/242/2",
+    "dk/242/3",
+    "dk/242/4",
+    "dk/242/5",
+    "dk/242/6",
+    "dk/242/7",
+    "dk/242/8",
+    "dk/242/9",
+    "dk/243/1",
+    "dk/243/2",
+    "dk/243/3",
+    "dk/244/1",
+    "dk/244/2",
+    "dk/245/1",
+    "dk/245/2",
+    "dk/245/3",
+    "dk/245/4",
+    "dk/246/1",
+    "dk/246/2",
+    "dk/246/3",
+    "dk/247/1",
+    "dk/247/2",
+    "dk/247/3",
+    "dk/247/4",
+    "dk/248/1",
+    "dk/248/2",
+    "dk/248/3",
+    "dk/248/4",
+    "dk/249/1",
+    "dk/249/2",
+    "dk/249/3",
+    "dk/249/4",
+    "dk/250/1",
+    "dk/250/2",
+    "dk/250/3",
+    "dk/250/4",
+    "dk/250/5",
+    "dk/250/6",
+    "dk/250/7",
+    "dk/250/8",
+    "dk/251/1",
+    "dk/251/2",
+    "dk/251/3",
+    "dk/251/4",
+    "dk/252/1",
+    "dk/252/2",
+    "dk/253/1",
+    "dk/253/2",
+    "dk/254/1",
+    "dk/254/2",
+    "dk/254/3",
+    "dk/255",
+    "dk/256/1",
+    "dk/256/2",
+    "dk/256/3",
+    "dk/256/4",
+    "dk/256/5",
+    "dk/256/6",
+    "dk/257/1",
+    "dk/257/2",
+    "dk/257/3",
+    "dk/258",
+    "dk/259/1",
+    "dk/259/2",
+    "dk/260/1",
+    "dk/260/2",
+    "dk/260/3",
+    "dk/260/4",
+    "dk/260/5"
+   ],
+   "chars": 34310
+  },
+  "D1": {
+   "file": "data/slices/D1.md",
+   "articles": [
+    "definitions",
+    "definitions"
+   ],
+   "ids": [
+    "dk/1/1",
+    "dk/2/1",
+    "dk/14/3",
+    "dk/14/4",
+    "dk/15/1",
+    "dk/18",
+    "dk/21/4",
+    "dk/22/2",
+    "dk/22/3",
+    "dk/23/2",
+    "dk/23/3",
+    "dk/23/4",
+    "dk/23/8",
+    "dk/25/3",
+    "dk/25/4",
+    "dk/25/5",
+    "dk/26/1",
+    "dk/26/4",
+    "dk/32/2",
+    "dk/33/2",
+    "dk/33/3",
+    "dk/34/2",
+    "dk/34/4",
+    "dk/42/1",
+    "dk/45/2",
+    "dk/48/3",
+    "dk/51/2",
+    "dk/54/3",
+    "dk/56/1",
+    "dk/60/2",
+    "dk/62/2",
+    "dk/63/1",
+    "dk/63/4",
+    "dk/65/6",
+    "dk/65/9",
+    "dk/67/1",
+    "dk/68/1",
+    "dk/68/2",
+    "dk/72/1",
+    "dk/72/5",
+    "dk/74/3",
+    "dk/81/1",
+    "dk/98/2",
+    "dk/100/1",
+    "dk/101/1",
+    "dk/101/2",
+    "dk/108/12",
+    "dk/111/1",
+    "dk/113/1",
+    "dk/117/1",
+    "dk/117/2",
+    "dk/118/4",
+    "dk/119/1",
+    "dk/122/1",
+    "dk/124/1",
+    "dk/126/1",
+    "dk/132/1",
+    "dk/139/1",
+    "dk/140/5",
+    "dk/140/6",
+    "dk/141/2",
+    "dk/148/8",
+    "dk/149/1",
+    "dk/159/2",
+    "dk/162/1",
+    "dk/162/2",
+    "dk/165/1",
+    "dk/165/5",
+    "dk/168/1",
+    "dk/168/2",
+    "dk/168/7",
+    "dk/171/5",
+    "dk/171/11",
+    "dk/172/1",
+    "dk/178",
+    "dk/179/4",
+    "dk/180/1",
+    "dk/180/2",
+    "dk/181/3",
+    "dk/186/2",
+    "dk/188/6",
+    "dk/188/9",
+    "dk/190",
+    "dk/197/1",
+    "dk/198/6",
+    "dk/204/1",
+    "dk/204/3",
+    "dk/204/5",
+    "dk/213/1",
+    "dk/213/3",
+    "dk/213/4",
+    "dk/213/5",
+    "dk/217/4",
+    "dk/220/2",
+    "dk/221/4",
+    "dk/222/1",
+    "dk/223/4",
+    "dk/223/5",
+    "dk/226/8",
+    "dk/227",
+    "dk/231/3",
+    "dk/231/6",
+    "dk/234/2",
+    "dk/236/1",
+    "dk/236/7",
+    "dk/237/1",
+    "dk/237/4",
+    "dk/240/1",
+    "dk/255",
+    "dk/256/2"
+   ],
+   "chars": 51307
+  },
+  "A1": {
+   "file": "data/slices/A1.md",
+   "articles": [
+    "28",
+    "260"
+   ],
+   "ids": [
+    "dk/28/1",
+    "dk/28/2",
+    "dk/28/3",
+    "dk/41/1",
+    "dk/41/2",
+    "dk/41/3",
+    "dk/41/4",
+    "dk/52/1",
+    "dk/52/2",
+    "dk/52/3",
+    "dk/52/4",
+    "dk/52/5",
+    "dk/52/6",
+    "dk/52/7",
+    "dk/52/8",
+    "dk/53",
+    "dk/84/1",
+    "dk/84/2",
+    "dk/84/3",
+    "dk/84/4",
+    "dk/84/5",
+    "dk/84/6",
+    "dk/84/7",
+    "dk/126/1",
+    "dk/126/2",
+    "dk/126/3",
+    "dk/126/4",
+    "dk/126/5",
+    "dk/127",
+    "dk/127/1",
+    "dk/127/2",
+    "dk/127/3",
+    "dk/127/4",
+    "dk/127/5",
+    "dk/127/6",
+    "dk/132/1",
+    "dk/132/2",
+    "dk/132/3",
+    "dk/134/1",
+    "dk/134/2",
+    "dk/134/3",
+    "dk/134/4",
+    "dk/134/5",
+    "dk/146/1",
+    "dk/146/2",
+    "dk/147/1",
+    "dk/147/2",
+    "dk/147/3",
+    "dk/159/1",
+    "dk/159/2",
+    "dk/166/1",
+    "dk/166/2",
+    "dk/166/3",
+    "dk/166/4",
+    "dk/175/1",
+    "dk/175/2",
+    "dk/175/3",
+    "dk/175/4",
+    "dk/179/1",
+    "dk/179/2",
+    "dk/179/3",
+    "dk/179/4",
+    "dk/222/1",
+    "dk/222/2",
+    "dk/222/3",
+    "dk/226/1",
+    "dk/226/2",
+    "dk/226/3",
+    "dk/226/4",
+    "dk/226/5",
+    "dk/226/6",
+    "dk/226/7",
+    "dk/226/8",
+    "dk/226/9",
+    "dk/226/10",
+    "dk/226/11",
+    "dk/226/12",
+    "dk/228/1",
+    "dk/228/2",
+    "dk/228/3",
+    "dk/228/4",
+    "dk/228/5",
+    "dk/241/1",
+    "dk/241/2",
+    "dk/241/3",
+    "dk/241/4",
+    "dk/241/5",
+    "dk/241/6",
+    "dk/241/7",
+    "dk/244/1",
+    "dk/244/2",
+    "dk/246/1",
+    "dk/246/2",
+    "dk/246/3",
+    "dk/248/1",
+    "dk/248/2",
+    "dk/248/3",
+    "dk/248/4",
+    "dk/260/1",
+    "dk/260/2",
+    "dk/260/3",
+    "dk/260/4",
+    "dk/260/5"
+   ],
+   "chars": 41369,
+   "straipsniai": [
+    "28",
+    "41",
+    "52",
+    "53",
+    "84",
+    "126",
+    "127",
+    "132",
+    "134",
+    "146",
+    "147",
+    "159",
+    "166",
+    "175",
+    "179",
+    "222",
+    "226",
+    "228",
+    "241",
+    "244",
+    "246",
+    "248",
+    "260"
+   ]
+  }
+ },
+ "excluded": [
+  [
+   "dk/priedas",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/2",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/3",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/4",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/5",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/6",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/7",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/8",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/9",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/10",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/11",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/12",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/13",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/14",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/15",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/16",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/17",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/18",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/priedas/19",
+   "priedas: ES teisės aktų sąrašas"
+  ],
+  [
+   "dk/1",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/2",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/3",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/4",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/5",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/6",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/7",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/8",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/9",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/10",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/11",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/12",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/13",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/14",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/15",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/16",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/19",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/21",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/22",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/23",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/24",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/25",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/26",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/27",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/28",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/29",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/30",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/31",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/32",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/33",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/34",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/35",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/36",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/37",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/38",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/39",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/40",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/41",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/42",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/43",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/44",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/45",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/46",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/47",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/48",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/49",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/50",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/52",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/54",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/55",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/56",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/57",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/58",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/59",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/60",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/61",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/62",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/63",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/64",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/65",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/66",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/67",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/68",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/69",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/70",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/71",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/72",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/72^1",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/74",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/75",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/78",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/79",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/80",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/81",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/82",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/83",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/84",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/89",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/90",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/91",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/92",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/93",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/94",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/95",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/96",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/97",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/98",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/99",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/100",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/101",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/103",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/104",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/105",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/107",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/108",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/109",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/111",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/112",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/113",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/115",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/116",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/117",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/118",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/119",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/120",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/122",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/123",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/124",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/125",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/126",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/128",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/129",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/130",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/131",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/132",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/133",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/134",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/135",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/136",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/137",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/138",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/139",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/140",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/141",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/142",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/143",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/145",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/146",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/147",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/148",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/149",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/150",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/152",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/153",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/155",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/156",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/157",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/158",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/159",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/161",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/162",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/165",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/166",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/167",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/168",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/169",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/170",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/171",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/172",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/173",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/174",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/175",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/176",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/177",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/179",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/180",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/181",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/182",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/183",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/184",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/185",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/186",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/188",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/189",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/192",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/193",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/194",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/195",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/196",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/197",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/198",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/200",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/201",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/203",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/204",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/205",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/206",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/207",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/208",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/209",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/210",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/211",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/212",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/213",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/214",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/215",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/216",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/217",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/218",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/219",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/220",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/221",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/222",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/223",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/224",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/225",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/226",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/228",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/229",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/230",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/231",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/232",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/234",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/235",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/236",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/237",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/238",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/239",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/240",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/241",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/242",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/243",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/244",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/245",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/246",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/247",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/248",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/249",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/250",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/251",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/252",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/253",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/254",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/256",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/257",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/259",
+   "tuščia nuostata (tik antraštė)"
+  ],
+  [
+   "dk/260",
+   "tuščia nuostata (tik antraštė)"
+  ]
+ ]
+}
